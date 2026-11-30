@@ -16,12 +16,11 @@ GamespecChecker is a browser based web application (built with HTML, CSS, and Ja
 - Gamers enter their PC specifications and select a game to automatically check whether their computer meets the game's minimum or recommended system requirements.
 
 ## Pages
-Homepage: Introduces GamespecChecker, explains its purpose, and displays popular games that users can select.
-App Page (Compatibility Checker): Allows users to enter their PC specifications (CPU, GPU, RAM, and storage) and check game compatibility.
-Results Dashboard Page: Displays the compatibility result, indicating whether the PC meets minimum or recommended requirements, with a Check Another button.
+- Homepage: Introduces GamespecChecker, explains its purpose, and displays popular games that users can select.
+- App Page (Compatibility Checker): Allows users to enter their PC specifications (CPU, GPU, RAM, and storage) and check game compatibility.
+- Results Dashboard Page: Displays the compatibility result, indicating whether the PC meets minimum or recommended requirements, with a Check Another button.
 
 ## Team
-<!-- Name – role. Example: Juan Dela Cruz – Developer -->
 Lian Kharl C. Tutor - Developer
 Kent Brian G. Garban - Team support
 
