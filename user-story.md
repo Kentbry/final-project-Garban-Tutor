@@ -1,40 +1,16 @@
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
+As a gamer, I want to enter my personal computer's hardware specifications directly into the web browser without logging in or downloading extra software, so that I can prepare my system profile for a compatibility check. 
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+### Feature: PC Specification Input
+US1: As a gamer, I want to enter my computer's parts directly into the web browser without logging in or downloading extra software, so that I can prepare my PC details for a compatibility check.
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+### Feature:  Game Requirements Display
 
-US - User Story
--->
+US1: As a gamer, I want to view the minimum and recommended system requirements for a selected game, so that I know the exact PC parts needed before downloading or buying it.
 
-### Feature: 
-US1:
+### Feature: Compatibility Checker & Result Dashboard
 
-US2:
+US1:  As a gamer, I want the system to compare my PC parts against a game's requirements and display the results with an option to check another game, so that I know if my computer can run the game without lag or crashing.
 
-US3:
-
-### Feature: 
-US1:
-
-US2:
-
-US3:
-
-### Feature:
-US1:
-
-US2:
-
-US3:
 
