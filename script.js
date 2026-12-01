@@ -66,3 +66,58 @@ if (gameSelect && specForm) {
     window.location.href = "results.html";
   });
 }
+
+const verdictHeading = document.getElementById("verdict-heading");
+
+if (verdictHeading) {
+  const saved = JSON.parse(localStorage.getItem("gamespecData"));
+  const game = saved ? GAMES[saved.gameKey] : null;
+
+  if (!saved || !game) {
+    verdictHeading.textContent = "No PC Specs Found";
+    document.getElementById("verdict-summary").textContent = "Please select a game and enter your specs first.";
+  } else {
+    document.getElementById("result-game-title").textContent = `Results for ${game.name}`;
+
+    const meetsRec =
+      saved.cpu >= game.rec.cpu &&
+      saved.gpu >= game.rec.gpu &&
+      saved.ram >= game.rec.ram &&
+      saved.storage >= game.rec.storage;
+
+    const meetsMin =
+      saved.cpu >= game.min.cpu &&
+      saved.gpu >= game.min.gpu &&
+      saved.ram >= game.min.ram &&
+      saved.storage >= game.min.storage;
+
+    if (meetsRec) {
+      verdictHeading.textContent = "Meets Recommended Requirements";
+      document.getElementById("verdict-summary").textContent = "Your PC can run this game smoothly at recommended settings.";
+    } else if (meetsMin) {
+      verdictHeading.textContent = "Meets Minimum Requirements";
+      document.getElementById("verdict-summary").textContent = "Your PC can run this game, though you may need medium or low settings.";
+    } else {
+      verdictHeading.textContent = "Below Minimum Requirements";
+      document.getElementById("verdict-summary").textContent = "One or more parts fall below the minimum specs for this game.";
+    }
+
+    const parts = [
+      { label: "CPU Tier", user: `Tier ${saved.cpu}`, min: `Tier ${game.min.cpu}`, pass: saved.cpu >= game.min.cpu },
+      { label: "GPU Tier", user: `Tier ${saved.gpu}`, min: `Tier ${game.min.gpu}`, pass: saved.gpu >= game.min.gpu },
+      { label: "RAM", user: `${saved.ram} GB`, min: `${game.min.ram} GB`, pass: saved.ram >= game.min.ram },
+      { label: "Storage", user: `${saved.storage} GB`, min: `${game.min.storage} GB`, pass: saved.storage >= game.min.storage }
+    ];
+
+    const breakdownList = document.getElementById("breakdown-list");
+    breakdownList.innerHTML = parts
+      .map(
+        (part) => `
+        <div class="req-card">
+          <h3>${part.label}: ${part.pass ? "PASS" : "LOW"}</h3>
+          <p>Your PC: ${part.user} (Min: ${part.min})</p>
+        </div>`
+      )
+      .join("");
+  }
+}
