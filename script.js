@@ -30,3 +30,39 @@ const GAMES = {
     rec: { cpu: 3, gpu: 3, ram: 16, storage: 60, text: "i7-8700K / Ryzen 5 3600X, GTX 1070, 16GB RAM, 60GB" }
   }
 };
+
+const gameSelect = document.getElementById("game-select");
+const specForm = document.getElementById("spec-form");
+
+function updateRequirementsDisplay(gameKey) {
+  const game = GAMES[gameKey];
+  if (!game) return;
+  document.getElementById("min-specs").textContent = game.min.text;
+  document.getElementById("rec-specs").textContent = game.rec.text;
+}
+
+if (gameSelect && specForm) {
+  const params = new URLSearchParams(window.location.search);
+  const urlGame = params.get("game");
+  if (urlGame && GAMES[urlGame]) {
+    gameSelect.value = urlGame;
+  }
+  updateRequirementsDisplay(gameSelect.value);
+
+  gameSelect.addEventListener("change", () => {
+    updateRequirementsDisplay(gameSelect.value);
+  });
+
+  specForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const userCheck = {
+      gameKey: gameSelect.value,
+      cpu: Number(document.getElementById("cpu-select").value),
+      gpu: Number(document.getElementById("gpu-select").value),
+      ram: Number(document.getElementById("ram-input").value),
+      storage: Number(document.getElementById("storage-input").value)
+    };
+    localStorage.setItem("gamespecData", JSON.stringify(userCheck));
+    window.location.href = "results.html";
+  });
+}
