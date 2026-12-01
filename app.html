@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamespecChecker - Compatibility Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>PC Compatibility Checker</h1>
+    <p>Select a game and enter your hardware specs to test compatibility.</p>
+    <a href="index.html" class="secondary-btn">Back to Home</a>
+  </header>
+
+  <main class="container"><section class="checker-box">
+      <h2>1. Choose a Game</h2>
+      <label for="game-select">Select Game:</label>
+      <select id="game-select">
+        <option value="wuwa">Wuthering Waves</option>
+        <option value="tekken8">Tekken 8</option>
+        <option value="bloodborne">Bloodborne</option>
+        <option value="cyberpunk">Cyberpunk 2077</option>
+        <option value="rdr2">Red Dead Redemption 2</option>
+        <option value="eldenring">Elden Ring</option>
+      </select>
+
+      <div id="requirements-display" class="reqs-grid">
+        <div class="req-card">
+          <h3>Minimum Requirements</h3>
+          <p id="min-specs">Select a game to view minimum specs.</p>
+        </div>
+        <div class="req-card">
+          <h3>Recommended Requirements</h3>
+          <p id="rec-specs">Select a game to view recommended specs.</p>
+        </div>
+      </div>
+    </section></main>
+  <script src="script.js"></script>
+</body>
+</html>
