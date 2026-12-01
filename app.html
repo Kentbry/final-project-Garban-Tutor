@@ -35,7 +35,36 @@
           <p id="rec-specs">Select a game to view recommended specs.</p>
         </div>
       </div>
-    </section></main>
+    </section>
+    <section class="checker-box">
+      <h2>2. Enter Your PC Specs</h2>
+      <form id="spec-form">
+        <label for="cpu-select">CPU Tier:</label>
+        <select id="cpu-select" required>
+          <option value="1">Entry (Intel i3 / Ryzen 3)</option>
+          <option value="2">Mid-Range (Intel i5 / Ryzen 5)</option>
+          <option value="3">High-End (Intel i7 / Ryzen 7)</option>
+          <option value="4">Enthusiast (Intel i9 / Ryzen 9)</option>
+        </select>
+
+        <label for="gpu-select">GPU Tier:</label>
+        <select id="gpu-select" required>
+          <option value="1">Entry (GTX 1050 / RX 560)</option>
+          <option value="2">Mid-Range (GTX 1660 / RTX 3050)</option>
+          <option value="3">High-End (RTX 3060 / RX 6700 XT)</option>
+          <option value="4">Enthusiast (RTX 4070 / RX 7800 XT+)</option>
+        </select>
+
+        <label for="ram-input">RAM (in GB):</label>
+        <input type="number" id="ram-input" min="2" max="128" placeholder="e.g., 16" required>
+
+        <label for="storage-input">Free Storage (in GB):</label>
+        <input type="number" id="storage-input" min="5" max="4000" placeholder="e.g., 100" required>
+
+        <button type="submit" class="primary-btn">Check Compatibility</button>
+      </form>
+    </section>
+  </main>
   <script src="script.js"></script>
 </body>
 </html>

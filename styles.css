@@ -60,3 +60,49 @@ body {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+.checker-box {
+  background-color: #161214;
+  border: 1px solid #2e2428;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.reqs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.req-card {
+  background-color: #0b090a;
+  border-left: 3px solid #ff2a4b;
+  padding: 1rem;
+}
+
+#spec-form label, .checker-box label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+#spec-form select, #spec-form input, .checker-box select {
+  width: 100%;
+  padding: 0.65rem;
+  margin-top: 0.35rem;
+  background-color: #0b090a;
+  color: #f1f5f9;
+  border: 1px solid #2e2428;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+#spec-form button {
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 1.5rem;
+  font-size: 1rem;
+}
