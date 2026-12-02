@@ -3,19 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
   <title>GamespecChecker - Compatibility Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <h1>PC Compatibility Checker</h1>
-    <p>Select a game and enter your hardware specs to test compatibility.</p>
-    <a href="index.html" class="secondary-btn">Back to Home</a>
+  <nav class="nav">
+  <a href="index.html" class="logo">GamespecChecker</a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="index.html#games">Games</a>
+    <a href="app.html" aria-current="page">Spec Checker</a>
+  </div>
+</nav>
+
+  <header class="wrap page-head">
+    <h1>Can your PC run it?</h1>
+    <p>Choose a game, then tell us what your PC is made of.</p>
   </header>
 
-  <main class="container"><section class="checker-box">
-      <h2>1. Choose a Game</h2>
-      <label for="game-select">Select Game:</label>
+  <main class="wrap steps">
+    <section class="checker-box">
+      <h2>Choose a game</h2>
+      <label for="game-select">Game</label>
       <select id="game-select">
         <option value="wuwa">Wuthering Waves</option>
         <option value="tekken8">Tekken 8</option>
@@ -26,45 +39,51 @@
       </select>
 
       <div id="requirements-display" class="reqs-grid">
-        <div class="req-card">
-          <h3>Minimum Requirements</h3>
+        <div>
+          <h3>Minimum</h3>
           <p id="min-specs">Select a game to view minimum specs.</p>
         </div>
-        <div class="req-card">
-          <h3>Recommended Requirements</h3>
+        <div>
+          <h3>Recommended</h3>
           <p id="rec-specs">Select a game to view recommended specs.</p>
         </div>
       </div>
     </section>
+
     <section class="checker-box">
-      <h2>2. Enter Your PC Specs</h2>
+      <h2>Enter your PC specs</h2>
       <form id="spec-form">
-        <label for="cpu-select">CPU Tier:</label>
-        <select id="cpu-select" required>
-          <option value="1">Entry (Intel i3 / Ryzen 3)</option>
-          <option value="2">Mid-Range (Intel i5 / Ryzen 5)</option>
-          <option value="3">High-End (Intel i7 / Ryzen 7)</option>
-          <option value="4">Enthusiast (Intel i9 / Ryzen 9)</option>
-        </select>
-
-        <label for="gpu-select">GPU Tier:</label>
-        <select id="gpu-select" required>
-          <option value="1">Entry (GTX 1050 / RX 560)</option>
-          <option value="2">Mid-Range (GTX 1660 / RTX 3050)</option>
-          <option value="3">High-End (RTX 3060 / RX 6700 XT)</option>
-          <option value="4">Enthusiast (RTX 4070 / RX 7800 XT+)</option>
-        </select>
-
-        <label for="ram-input">RAM (in GB):</label>
-        <input type="number" id="ram-input" min="2" max="128" placeholder="e.g., 16" required>
-
-        <label for="storage-input">Free Storage (in GB):</label>
-        <input type="number" id="storage-input" min="5" max="4000" placeholder="e.g., 100" required>
-
-        <button type="submit" class="primary-btn">Check Compatibility</button>
+        <div>
+          <label for="cpu-select">CPU tier</label>
+          <select id="cpu-select" required>
+            <option value="1">Entry (Intel i3 / Ryzen 3)</option>
+            <option value="2">Mid-range (Intel i5 / Ryzen 5)</option>
+            <option value="3">High-end (Intel i7 / Ryzen 7)</option>
+            <option value="4">Enthusiast (Intel i9 / Ryzen 9)</option>
+          </select>
+        </div>
+        <div>
+          <label for="gpu-select">GPU tier</label>
+          <select id="gpu-select" required>
+            <option value="1">Entry (GTX 1050 / RX 560)</option>
+            <option value="2">Mid-range (GTX 1660 / RTX 3050)</option>
+            <option value="3">High-end (RTX 3060 / RX 6700 XT)</option>
+            <option value="4">Enthusiast (RTX 4070 / RX 7800 XT+)</option>
+          </select>
+        </div>
+        <div>
+          <label for="ram-input">RAM (GB)</label>
+          <input type="number" id="ram-input" min="2" max="128" placeholder="e.g., 16" required>
+        </div>
+        <div>
+          <label for="storage-input">Free storage (GB)</label>
+          <input type="number" id="storage-input" min="5" max="4000" placeholder="e.g., 100" required>
+        </div>
+        <button type="submit" class="primary-btn">See my results</button>
       </form>
     </section>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>

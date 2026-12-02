@@ -1,51 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
   <title>GamespecChecker - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
+<body class="home">
+  <nav class="nav">
+    <a href="index.html" class="logo">GamespecChecker</a>
+    <div class="links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="#games">Games</a>
+      <a href="app.html">Spec Checker</a>
+    </div>
+  </nav>
 
-<body>
-<header class="site-header">
-    <h1>GamespecChecker</h1>
-    <p>Not sure if your PC can handle a game without lag? Check your hardware compatibility in seconds.</p>
-    <a href="app.html" class="primary-btn">Check My PC Specs</a>
-  </header>
-  <div class="game-list">
-        <article class="game-card">
-          <h3>Wuthering Waves</h3>
-          <p>Fast-paced open-world action RPG with flashy combat.</p>
-          <a href="app.html?game=wuwa" class="secondary-btn">Check Specs</a>
+  <main>
+    <h1 class="sr">GamespecChecker: check if your PC can run a game</h1>
+
+    <div class="full">
+      <section class="slider" aria-roledescription="carousel" aria-label="Top games">
+        <article class="slide active">
+          <img src="images/Eldenring.png" alt="" onerror="this.style.display='none'">
+          <div class="slide-body">
+            <div class="badges"><span>Action RPG</span><span>2022</span><span>60 GB</span></div>
+            <h2>Elden Ring</h2>
+            <p>Expansive dark-fantasy action RPG with large worlds.</p>
+            <a class="primary-btn" href="app.html?game=eldenring">Check specs</a>
+          </div>
         </article>
-        <article class="game-card">
-          <h3>Tekken 8</h3>
-          <p>3D fighting game powered by Unreal Engine 5.</p>
-          <a href="app.html?game=tekken8" class="secondary-btn">Check Specs</a>
+        <article class="slide">
+          <img src="images/cyberpunk2077.png" alt="" onerror="this.style.display='none'">
+          <div class="slide-body">
+            <div class="badges"><span>Open world</span><span>2020</span><span>70 GB</span></div>
+            <h2>Cyberpunk 2077</h2>
+            <p>Demanding sci-fi RPG that tests your GPU and SSD.</p>
+            <a class="primary-btn" href="app.html?game=cyberpunk">Check specs</a>
+          </div>
         </article>
-        <article class="game-card">
-          <h3>Bloodborne</h3>
-          <p>Gothic action RPG (PC port/emulation requirements).</p>
-          <a href="app.html?game=bloodborne" class="secondary-btn">Check Specs</a>
+        <article class="slide">
+          <img src="images/wuwa.png" alt="" onerror="this.style.display='none'">
+          <div class="slide-body">
+            <div class="badges"><span>Action RPG</span><span>2024</span><span>30 GB</span></div>
+            <h2>Wuthering Waves</h2>
+            <p>Fast-paced open-world action RPG with flashy combat.</p>
+            <a class="primary-btn" href="app.html?game=wuwa">Check specs</a>
+          </div>
         </article>
-        <article class="game-card">
-          <h3>Cyberpunk 2077</h3>
-          <p>Demanding sci-fi RPG that tests your GPU and SSD.</p>
-          <a href="app.html?game=cyberpunk" class="secondary-btn">Check Specs</a>
+        <article class="slide">
+          <img src="images/tekken 8.webp" alt="" onerror="this.style.display='none'">
+          <div class="slide-body">
+            <div class="badges"><span>Fighting</span><span>2024</span><span>100 GB</span></div>
+            <h2>Tekken 8</h2>
+            <p>3D fighting game powered by Unreal Engine 5.</p>
+            <a class="primary-btn" href="app.html?game=tekken8">Check specs</a>
+          </div>
         </article>
-        <article class="game-card">
-          <h3>Red Dead Redemption 2</h3>
-          <p>Detailed open-world western requiring high storage.</p>
-          <a href="app.html?game=rdr2" class="secondary-btn">Check Specs</a>
+        <article class="slide">
+          <img src="images/rdr2.png" alt="" onerror="this.style.display='none'">
+          <div class="slide-body">
+            <div class="badges"><span>Open world</span><span>2018</span><span>150 GB</span></div>
+            <h2>Red Dead Redemption 2</h2>
+            <p>Detailed open-world western requiring high storage.</p>
+            <a class="primary-btn" href="app.html?game=rdr2">Check specs</a>
+          </div>
         </article>
-        <article class="game-card">
-          <h3>Elden Ring</h3>
-          <p>Expansive dark-fantasy action RPG with large worlds.</p>
-          <a href="app.html?game=eldenring" class="secondary-btn">Check Specs</a>
+        <div class="slider-ui">
+          <button type="button" class="prev" aria-label="Previous game">&#8249;</button>
+          <span class="count" aria-live="polite">1 / 5</span>
+          <button type="button" class="next" aria-label="Next game">&#8250;</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- LATEST GAMES: 16 cards = 4x4, all the same size.
+         Add the word "popular" to a card's class to show the Popular badge. -->
+    <section id="games" class="full">
+      <h2 class="sec-title">Latest games</h2>
+      <div class="chips">
+        <button type="button" class="chip" data-genre="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-genre="Action RPG" aria-pressed="false">Action RPG</button>
+        <button type="button" class="chip" data-genre="RPG" aria-pressed="false">RPG</button>
+        <button type="button" class="chip" data-genre="Action" aria-pressed="false">Action</button>
+        <button type="button" class="chip" data-genre="Fighting" aria-pressed="false">Fighting</button>
+        <button type="button" class="chip" data-genre="Open world" aria-pressed="false">Open world</button>
+      </div>
+
+      <div class="latest-grid">
+        <article class="game-card popular" data-genre="Action RPG">
+          <div class="thumb"><img src="images/Eldenring.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Elden Ring</h3><p>Action RPG, 2022</p><a href="app.html?game=eldenring" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Fighting">
+          <div class="thumb"><img src="images/tekken 8.webp" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Tekken 8</h3><p>Fighting, 2024</p><a href="app.html?game=tekken8" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action RPG">
+          <div class="thumb"><img src="images/wuwa.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Wuthering Waves</h3><p>Action RPG, 2024</p><a href="app.html?game=wuwa" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action RPG">
+          <div class="thumb"><img src="images/monkey.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Black Myth: Wukong</h3><p>Action RPG, 2024</p><a href="app.html?game=wukong" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action">
+          <div class="thumb"><img src="images/MHW.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Monster Hunter Wilds</h3><p>Action, 2025</p><a href="app.html?game=mhw" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card popular" data-genre="Open world">
+          <div class="thumb"><img src="images/cyberpunk2077.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Cyberpunk 2077</h3><p>Open world, 2020</p><a href="app.html?game=cyberpunk" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action">
+          <div class="thumb"><img src="images/stellar-blade-pc-steam.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Stellar Blade</h3><p>Action, 2024</p><a href="app.html?game=stellarblade" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action RPG">
+          <div class="thumb"><img src="images/bloodborne.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Bloodborne</h3><p>Action RPG, 2015</p><a href="app.html?game=bloodborne" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Open world">
+          <div class="thumb"><img src="images/rdr2.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Red Dead Redemption 2</h3><p>Open world, 2018</p><a href="app.html?game=rdr2" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card popular" data-genre="Open world">
+          <div class="thumb"><img src="images/gtaV.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Grand Theft Auto V</h3><p>Open world, 2015</p><a href="app.html?game=gta5" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="RPG">
+          <div class="thumb"><img src="images/baldurs.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Baldur's Gate 3</h3><p>RPG, 2023</p><a href="app.html?game=bg3" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action RPG">
+          <div class="thumb"><img src="images/thewitcher3.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>The Witcher 3</h3><p>Action RPG, 2015</p><a href="app.html?game=witcher3" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action">
+          <div class="thumb"><img src="images/gow.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>God of War</h3><p>Action, 2022</p><a href="app.html?game=gow" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action">
+          <div class="thumb"><img src="images/helldivers2.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Helldivers 2</h3><p>Action, 2024</p><a href="app.html?game=helldivers2" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Action RPG">
+          <div class="thumb"><img src="images/hogwartslegacy.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Hogwarts Legacy</h3><p>Action RPG, 2023</p><a href="app.html?game=hogwarts" class="tile-link">Check specs</a></div>
+        </article>
+        <article class="game-card" data-genre="Open world">
+          <div class="thumb"><img src="images/palworld.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Palworld</h3><p>Open world, 2024</p><a href="app.html?game=palworld" class="tile-link">Check specs</a></div>
         </article>
       </div>
-</body>
+    </section>
 
+    <div class="wrap">
+      <section class="checker-box tip">
+        <h2>Not sure what's in your PC?</h2>
+        <p>Press Windows + R, type <b>dxdiag</b> and press Enter. It lists your CPU, RAM and graphics card. For free storage, open This PC.</p>
+        <a href="app.html" class="primary-btn">Open the spec checker</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap foot">Results compare hardware tiers and are estimates, not benchmarks.</footer>
+  <script src="home.js"></script>
+</body>
 </html>

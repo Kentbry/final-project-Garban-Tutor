@@ -3,24 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
   <title>GamespecChecker - Results</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <h1>Compatibility Results</h1>
+  <nav class="nav">
+    <a href="index.html" class="logo">GamespecChecker</a>
+    <a href="app.html">Check another game</a>
+  </nav>
+
+  <header class="wrap page-head">
+    <h1>Your results</h1>
     <p id="result-game-title">Checking your hardware...</p>
   </header>
 
-  <main class="container">
-    <section class="checker-box">
+  <main class="wrap">
+    <section class="checker-box verdict">
       <h2 id="verdict-heading">Loading verdict...</h2>
       <p id="verdict-summary"></p>
-      <div id="breakdown-list" class="reqs-grid"></div>
-      <a href="app.html" class="primary-btn">Check Another Game</a>
+      <div id="breakdown-list" class="gauges"></div>
+      <p class="legend">The bright marker is the minimum and the dim marker is the recommended spec.</p>
     </section>
+    <a href="app.html" class="primary-btn">Check another game</a>
   </main>
 
+  <footer class="wrap foot">Results compare hardware tiers and are estimates, not benchmarks.</footer>
   <script src="script.js"></script>
 </body>
 </html>
