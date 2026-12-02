@@ -1,6 +1,6 @@
 /* GamespecChecker
    Violet night theme. Color is used for the accent and for compatibility results
-   (green / amber / red). Background picture: images/bg.jpg */
+   (green / amber / red). Background picture: images/pc.png */
 :root {
   --bg: #0f0c1a;
   --panel: #181426;
@@ -14,7 +14,7 @@
   --low: #ff6b81;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
   font-family: "Archivo", system-ui, sans-serif;
@@ -96,16 +96,34 @@ h1, h2, h3 { font-stretch: 125%; font-weight: 800; line-height: 1.08; letter-spa
 .slider-ui button:hover { background: var(--panel); border-color: var(--accent); }
 .count { display: grid; place-items: center; padding: 0 0.9rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 
-/* ---------- Home: genre chips + latest games (compact 4x4) ---------- */
+/* ---------- Home: search, genre chips + latest games (compact 4x4) ---------- */
 .sec-title { font-size: 1.1rem; font-stretch: 100%; font-weight: 600; color: var(--mut); margin-bottom: 1rem; }
 #games { scroll-margin-top: 1rem; }
-.chips { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+.catalog-controls {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.75rem 1rem; margin-bottom: 1rem;
+}
+.search-bar { display: flex; gap: 0.5rem; flex: 1 1 260px; max-width: 420px; }
+.search-bar input { padding: 0.5rem 0.9rem; border-radius: 999px; }
+.search-btn {
+  padding: 0.5rem 1.15rem; border: 1px solid var(--accent); border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font: inherit; font-size: 0.95rem; font-weight: 700; cursor: pointer; white-space: nowrap;
+}
+.search-btn:hover { background: color-mix(in srgb, var(--accent) 80%, white); }
+
+.chips { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.25rem; }
 .chip {
   flex: none; padding: 0.45rem 1rem; border: 1px solid var(--line); border-radius: 999px;
   background: var(--panel); color: var(--tx); font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer;
 }
 .chip:hover { border-color: var(--accent); }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+.no-results {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 1.25rem; color: var(--mut); margin-bottom: 2rem;
+}
 
 .latest-grid { display: grid; grid-template-columns: 1fr; gap: 0.75rem; margin-bottom: 3rem; }
 .game-card {
@@ -136,7 +154,11 @@ h1, h2, h3 { font-stretch: 125%; font-weight: 800; line-height: 1.08; letter-spa
 .tile-link { font-size: 0.85rem; font-weight: 700; color: var(--accent); text-underline-offset: 4px; }
 .tile-link::after { content: ""; position: absolute; inset: 0; }
 
-.tip p { max-width: 56ch; margin-bottom: 1.25rem; color: var(--mut); }
+/* ---------- Home: "Not sure what's in your PC?" box ----------
+   heading on its own line, text on the left, button on the right */
+.tip { display: flex; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; flex-wrap: wrap; }
+.tip h2 { flex: 1 0 100%; margin-bottom: 0; }
+.tip p { flex: 1 1 36ch; max-width: 56ch; margin: 0; color: var(--mut); }
 
 /* ---------- Checker + results pages ---------- */
 .page-head { padding: 2rem 0 1.5rem; }
@@ -205,7 +227,7 @@ select:focus, input:focus {
 .gauges { display: grid; gap: 1.8rem; margin: 2rem 0 1.5rem; }
 .legend { color: var(--mut); font-size: 0.95rem; }
 
-.foot { color: var(--mut); font-size: 0.9rem; padding-top: 2rem; padding-bottom: 2.5rem; }
+.foot { color: var(--mut); font-size: 0.9rem; text-align: center; padding-top: 2rem; padding-bottom: 2.5rem; }
 
 /* ---------- Responsive ---------- */
 @media (min-width: 560px) {
@@ -219,8 +241,10 @@ select:focus, input:focus {
 }
 @media (min-width: 1000px) {
   .latest-grid { grid-template-columns: repeat(4, 1fr); }
-  .thumb { aspect-ratio: 5 / 2; }
+}
+@media (max-width: 559px) {
+  .tip .primary-btn { display: block; text-align: center; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

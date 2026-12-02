@@ -46,7 +46,7 @@
         <article class="slide">
           <img src="images/wuwa.png" alt="" onerror="this.style.display='none'">
           <div class="slide-body">
-            <div class="badges"><span>Action RPG</span><span>2024</span><span>30 GB</span></div>
+            <div class="badges"><span>Action RPG</span><span>2024</span><span>150 GB</span></div>
             <h2>Wuthering Waves</h2>
             <p>Fast-paced open-world action RPG with flashy combat.</p>
             <a class="primary-btn" href="app.html?game=wuwa">Check specs</a>
@@ -82,14 +82,23 @@
          Add the word "popular" to a card's class to show the Popular badge. -->
     <section id="games" class="full">
       <h2 class="sec-title">Latest games</h2>
-      <div class="chips">
-        <button type="button" class="chip" data-genre="all" aria-pressed="true">All</button>
-        <button type="button" class="chip" data-genre="Action RPG" aria-pressed="false">Action RPG</button>
-        <button type="button" class="chip" data-genre="RPG" aria-pressed="false">RPG</button>
-        <button type="button" class="chip" data-genre="Action" aria-pressed="false">Action</button>
-        <button type="button" class="chip" data-genre="Fighting" aria-pressed="false">Fighting</button>
-        <button type="button" class="chip" data-genre="Open world" aria-pressed="false">Open world</button>
+      <div class="catalog-controls">
+        <div class="chips" role="group" aria-label="Filter by genre">
+          <button type="button" class="chip" data-genre="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-genre="Action RPG" aria-pressed="false">Action RPG</button>
+          <button type="button" class="chip" data-genre="RPG" aria-pressed="false">RPG</button>
+          <button type="button" class="chip" data-genre="Action" aria-pressed="false">Action</button>
+          <button type="button" class="chip" data-genre="Fighting" aria-pressed="false">Fighting</button>
+          <button type="button" class="chip" data-genre="Open world" aria-pressed="false">Open world</button>
+        </div>
+        <form id="game-search-form" class="search-bar" role="search">
+          <label for="game-search-input" class="sr">Search game title</label>
+          <input type="search" id="game-search-input" placeholder="Search a game...">
+          <button type="submit" id="game-search-btn" class="search-btn">Search</button>
+        </form>
       </div>
+
+      <p id="no-results-msg" class="no-results" hidden>No games match your current filter or search.</p>
 
       <div class="latest-grid">
         <article class="game-card popular" data-genre="Action RPG">
@@ -97,7 +106,7 @@
           <div class="card-body"><h3>Elden Ring</h3><p>Action RPG, 2022</p><a href="app.html?game=eldenring" class="tile-link">Check specs</a></div>
         </article>
         <article class="game-card" data-genre="Fighting">
-          <div class="thumb"><img src="images/tekken 8.webp" alt="" onerror="this.style.display='none'"></div>
+          <div class="thumb"><img src="images/tekken8.webp" alt="" onerror="this.style.display='none'"></div>
           <div class="card-body"><h3>Tekken 8</h3><p>Fighting, 2024</p><a href="app.html?game=tekken8" class="tile-link">Check specs</a></div>
         </article>
         <article class="game-card" data-genre="Action RPG">
@@ -159,7 +168,7 @@
       </div>
     </section>
 
-    <div class="wrap">
+    <div class="full">
       <section class="checker-box tip">
         <h2>Not sure what's in your PC?</h2>
         <p>Press Windows + R, type <b>dxdiag</b> and press Enter. It lists your CPU, RAM and graphics card. For free storage, open This PC.</p>
@@ -169,6 +178,6 @@
   </main>
 
   <footer class="wrap foot">Results compare hardware tiers and are estimates, not benchmarks.</footer>
-  <script src="home.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

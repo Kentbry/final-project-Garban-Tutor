@@ -12,13 +12,13 @@
 </head>
 <body>
   <nav class="nav">
-  <a href="index.html" class="logo">GamespecChecker</a>
-  <div class="links">
-    <a href="index.html">Home</a>
-    <a href="index.html#games">Games</a>
-    <a href="app.html" aria-current="page">Spec Checker</a>
-  </div>
-</nav>
+    <a href="index.html" class="logo">GamespecChecker</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#games">Games</a>
+      <a href="app.html" aria-current="page">Spec Checker</a>
+    </div>
+  </nav>
 
   <header class="wrap page-head">
     <h1>Can your PC run it?</h1>
@@ -29,13 +29,24 @@
     <section class="checker-box">
       <h2>Choose a game</h2>
       <label for="game-select">Game</label>
-      <select id="game-select">
+      <select id="game-select" required>
+        <option value="" disabled selected>Select a game</option>
         <option value="wuwa">Wuthering Waves</option>
         <option value="tekken8">Tekken 8</option>
         <option value="bloodborne">Bloodborne</option>
         <option value="cyberpunk">Cyberpunk 2077</option>
         <option value="rdr2">Red Dead Redemption 2</option>
         <option value="eldenring">Elden Ring</option>
+        <option value="wukong">Black Myth: Wukong</option>
+        <option value="mhw">Monster Hunter Wilds</option>
+        <option value="stellarblade">Stellar Blade</option>
+        <option value="gta5">Grand Theft Auto V</option>
+        <option value="bg3">Baldur's Gate 3</option>
+        <option value="witcher3">The Witcher 3</option>
+        <option value="gow">God of War</option>
+        <option value="helldivers2">Helldivers 2</option>
+        <option value="hogwarts">Hogwarts Legacy</option>
+        <option value="palworld">Palworld</option>
       </select>
 
       <div id="requirements-display" class="reqs-grid">
@@ -56,6 +67,7 @@
         <div>
           <label for="cpu-select">CPU tier</label>
           <select id="cpu-select" required>
+            <option value="" disabled selected>Select your CPU tier</option>
             <option value="1">Entry (Intel i3 / Ryzen 3)</option>
             <option value="2">Mid-range (Intel i5 / Ryzen 5)</option>
             <option value="3">High-end (Intel i7 / Ryzen 7)</option>
@@ -65,6 +77,7 @@
         <div>
           <label for="gpu-select">GPU tier</label>
           <select id="gpu-select" required>
+            <option value="" disabled selected>Select your GPU tier</option>
             <option value="1">Entry (GTX 1050 / RX 560)</option>
             <option value="2">Mid-range (GTX 1660 / RTX 3050)</option>
             <option value="3">High-end (RTX 3060 / RX 6700 XT)</option>
