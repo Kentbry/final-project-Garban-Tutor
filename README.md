@@ -27,4 +27,4 @@ Check if your PC can run a game, right in your browser, with no account or insta
 - Kent Brian G. Garban – Team support
 
 ## Live Link
-<!-- Add your GitHub Pages link once deployed. -->
+https://kentbry.github.io/final-project-Garban-Tutor/
