@@ -15,7 +15,7 @@
     <a href="index.html" class="logo">GamespecChecker</a>
     <div class="links">
       <a href="index.html" aria-current="page">Home</a>
-      <a href="#games">Games</a>
+      <a href="games.html">Games</a>
       <a href="app.html">Spec Checker</a>
     </div>
   </nav>
@@ -53,7 +53,7 @@
           </div>
         </article>
         <article class="slide">
-          <img src="images/tekken 8.webp" alt="" onerror="this.style.display='none'">
+          <img src="images/tekken8.webp" alt="" onerror="this.style.display='none'">
           <div class="slide-body">
             <div class="badges"><span>Fighting</span><span>2024</span><span>100 GB</span></div>
             <h2>Tekken 8</h2>
@@ -78,92 +78,28 @@
       </section>
     </div>
 
-    <!-- LATEST GAMES: 16 cards = 4x4, all the same size.
-         Add the word "popular" to a card's class to show the Popular badge. -->
-    <section id="games" class="full">
-      <h2 class="sec-title">Latest games</h2>
-      <div class="catalog-controls">
-        <div class="chips" role="group" aria-label="Filter by genre">
-          <button type="button" class="chip" data-genre="all" aria-pressed="true">All</button>
-          <button type="button" class="chip" data-genre="Action RPG" aria-pressed="false">Action RPG</button>
-          <button type="button" class="chip" data-genre="RPG" aria-pressed="false">RPG</button>
-          <button type="button" class="chip" data-genre="Action" aria-pressed="false">Action</button>
-          <button type="button" class="chip" data-genre="Fighting" aria-pressed="false">Fighting</button>
-          <button type="button" class="chip" data-genre="Open world" aria-pressed="false">Open world</button>
-        </div>
-        <form id="game-search-form" class="search-bar" role="search">
-          <label for="game-search-input" class="sr">Search game title</label>
-          <input type="search" id="game-search-input" placeholder="Search a game...">
-          <button type="submit" id="game-search-btn" class="search-btn">Search</button>
-        </form>
+    <!-- Small preview. The full list with search is on games.html. Delete this whole section if you don't want it. -->
+    <section class="full">
+      <div class="more">
+        <h2 class="sec-title">Latest games</h2>
+        <a href="games.html" class="more-link">See all games</a>
       </div>
-
-      <p id="no-results-msg" class="no-results" hidden>No games match your current filter or search.</p>
-
       <div class="latest-grid">
-        <article class="game-card popular" data-genre="Action RPG">
-          <div class="thumb"><img src="images/Eldenring.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Elden Ring</h3><p>Action RPG, 2022</p><a href="app.html?game=eldenring" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Fighting">
-          <div class="thumb"><img src="images/tekken8.webp" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Tekken 8</h3><p>Fighting, 2024</p><a href="app.html?game=tekken8" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Action RPG">
-          <div class="thumb"><img src="images/wuwa.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Wuthering Waves</h3><p>Action RPG, 2024</p><a href="app.html?game=wuwa" class="tile-link">Check specs</a></div>
+        <article class="game-card" data-genre="Action">
+          <div class="thumb"><img src="images/MHW.png" alt="" onerror="this.style.display='none'"></div>
+          <div class="card-body"><h3>Monster Hunter Wilds</h3><p>Action, 2025</p><a href="app.html?game=mhw" class="tile-link">Check specs</a></div>
         </article>
         <article class="game-card" data-genre="Action RPG">
           <div class="thumb"><img src="images/monkey.png" alt="" onerror="this.style.display='none'"></div>
           <div class="card-body"><h3>Black Myth: Wukong</h3><p>Action RPG, 2024</p><a href="app.html?game=wukong" class="tile-link">Check specs</a></div>
         </article>
         <article class="game-card" data-genre="Action">
-          <div class="thumb"><img src="images/MHW.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Monster Hunter Wilds</h3><p>Action, 2025</p><a href="app.html?game=mhw" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card popular" data-genre="Open world">
-          <div class="thumb"><img src="images/cyberpunk2077.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Cyberpunk 2077</h3><p>Open world, 2020</p><a href="app.html?game=cyberpunk" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Action">
           <div class="thumb"><img src="images/stellar-blade-pc-steam.png" alt="" onerror="this.style.display='none'"></div>
           <div class="card-body"><h3>Stellar Blade</h3><p>Action, 2024</p><a href="app.html?game=stellarblade" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Action RPG">
-          <div class="thumb"><img src="images/bloodborne.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Bloodborne</h3><p>Action RPG, 2015</p><a href="app.html?game=bloodborne" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Open world">
-          <div class="thumb"><img src="images/rdr2.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Red Dead Redemption 2</h3><p>Open world, 2018</p><a href="app.html?game=rdr2" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card popular" data-genre="Open world">
-          <div class="thumb"><img src="images/gtaV.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Grand Theft Auto V</h3><p>Open world, 2015</p><a href="app.html?game=gta5" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="RPG">
-          <div class="thumb"><img src="images/baldurs.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Baldur's Gate 3</h3><p>RPG, 2023</p><a href="app.html?game=bg3" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Action RPG">
-          <div class="thumb"><img src="images/thewitcher3.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>The Witcher 3</h3><p>Action RPG, 2015</p><a href="app.html?game=witcher3" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Action">
-          <div class="thumb"><img src="images/gow.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>God of War</h3><p>Action, 2022</p><a href="app.html?game=gow" class="tile-link">Check specs</a></div>
         </article>
         <article class="game-card" data-genre="Action">
           <div class="thumb"><img src="images/helldivers2.png" alt="" onerror="this.style.display='none'"></div>
           <div class="card-body"><h3>Helldivers 2</h3><p>Action, 2024</p><a href="app.html?game=helldivers2" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Action RPG">
-          <div class="thumb"><img src="images/hogwartslegacy.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Hogwarts Legacy</h3><p>Action RPG, 2023</p><a href="app.html?game=hogwarts" class="tile-link">Check specs</a></div>
-        </article>
-        <article class="game-card" data-genre="Open world">
-          <div class="thumb"><img src="images/palworld.png" alt="" onerror="this.style.display='none'"></div>
-          <div class="card-body"><h3>Palworld</h3><p>Open world, 2024</p><a href="app.html?game=palworld" class="tile-link">Check specs</a></div>
         </article>
       </div>
     </section>

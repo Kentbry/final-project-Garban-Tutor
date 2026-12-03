@@ -15,7 +15,7 @@
     <a href="index.html" class="logo">GamespecChecker</a>
     <div class="links">
       <a href="index.html">Home</a>
-      <a href="index.html#games">Games</a>
+      <a href="games.html">Games</a>
       <a href="app.html" aria-current="page">Spec Checker</a>
     </div>
   </nav>
@@ -49,6 +49,14 @@
         <option value="palworld">Palworld</option>
       </select>
 
+      <div id="game-preview" class="game-preview" hidden>
+        <img id="preview-img" alt="">
+        <div>
+          <h3 id="preview-name"></h3>
+          <div id="preview-tags" class="tags"></div>
+        </div>
+      </div>
+
       <div id="requirements-display" class="reqs-grid">
         <div>
           <h3>Minimum</h3>
@@ -63,6 +71,16 @@
 
     <section class="checker-box">
       <h2>Enter your PC specs</h2>
+
+      <div class="presets" role="group" aria-label="Quick-fill presets">
+        <span>Not sure? Start from:</span>
+        <button type="button" class="preset" data-cpu="1" data-gpu="1" data-ram="8" data-storage="100" aria-pressed="false">Budget laptop</button>
+        <button type="button" class="preset" data-cpu="2" data-gpu="2" data-ram="16" data-storage="250" aria-pressed="false">Mid-range PC</button>
+        <button type="button" class="preset" data-cpu="3" data-gpu="3" data-ram="32" data-storage="500" aria-pressed="false">High-end rig</button>
+        <button type="button" class="preset" data-cpu="4" data-gpu="4" data-ram="64" data-storage="1000" aria-pressed="false">Enthusiast rig</button>
+      </div>
+      <p id="prefill-note" class="note" hidden>Filled in from your last check. Change anything that's different.</p>
+
       <form id="spec-form">
         <div>
           <label for="cpu-select">CPU tier</label>

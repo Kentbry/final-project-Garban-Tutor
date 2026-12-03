@@ -15,7 +15,8 @@
     <a href="index.html" class="logo">GamespecChecker</a>
     <div class="links">
       <a href="index.html">Home</a>
-      <a href="app.html">Check another game</a>
+      <a href="games.html">Games</a>
+      <a href="app.html" aria-current="page">Spec Checker</a>
     </div>
   </nav>
 
@@ -26,11 +27,18 @@
 
   <main class="wrap">
     <section class="checker-box verdict">
+      <div class="result-banner" id="result-banner" hidden><img id="result-img" alt=""></div>
       <h2 id="verdict-heading">Loading verdict...</h2>
       <p id="verdict-summary"></p>
       <div id="breakdown-list" class="gauges"></div>
       <p class="legend">The bright marker is the minimum and the dim marker is the recommended spec.</p>
     </section>
+
+    <section class="checker-box" id="library-box">
+      <h2>What else can your PC run?</h2>
+      <div id="library"></div>
+    </section>
+
     <a href="app.html" class="primary-btn">Check another game</a>
   </main>
 
