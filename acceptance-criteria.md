@@ -14,7 +14,7 @@ US2: As a gamer, I want to look up the minimum and recommended system requiremen
 
 - AC2.1: Given I am on the Games page, when I click "Check specs" on a game, then I see its minimum and recommended requirements.
 
-- AC2.2: Given I am on the Games page, when I type a title and click Search, then I see only the matching games .
+- AC2.2: Given I am on the Games page, when I type a title and click Search, then I see only the matching games.
 
 - AC2.3: Given no game matches my search, when I click Search, then I see "No games match your current filter or search."
 

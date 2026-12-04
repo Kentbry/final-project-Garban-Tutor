@@ -1,5 +1,5 @@
 # GamespecChecker
-Check if your PC can run a game, right in your browser, with no account or install.
+Know if your PC can run a game before you download or buy it.
 
 ## Problem
 - Gamers often can't tell if their PC's CPU, GPU, RAM, and storage meet a game's system requirements.
@@ -10,7 +10,8 @@ Check if your PC can run a game, right in your browser, with no account or insta
 - People planning to download or buy a PC game who want to check first
 
 ## Solution
-- GamespecChecker is a browser-based platform where gamers enter their PC specifications, view a game's minimum and recommended requirements, and see the compatibility result on a results dashboard, without needing an account or extra software.
+- GamespecChecker lets gamers pick a game, enter their PC specs, and see right away whether their PC can run it, before they download or buy it, all in the browser with no account or install.
+- It shows the game's minimum and recommended requirements, then rates each part (CPU, GPU, RAM, and storage) as recommended met, minimum met, or below minimum, so gamers know exactly what is holding their PC back.
 - Results compare hardware tiers and are estimates, not benchmarks.
 
 ## Main Feature
@@ -24,7 +25,7 @@ Check if your PC can run a game, right in your browser, with no account or insta
 
 ## Team
 - Lian Kharl C. Tutor – Developer
-- Kent Brian G. Garban – Team support
+- Kent Brian G. Garban – Co-Developer
 
 ## Live Link
 https://kentbry.github.io/final-project-Garban-Tutor/
