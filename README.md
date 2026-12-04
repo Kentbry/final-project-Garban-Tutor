@@ -17,7 +17,7 @@ Check if your PC can run a game, right in your browser, with no account or insta
 - Gamers enter their PC specifications and select a game to automatically check whether their computer meets the game's minimum or recommended requirements.
 
 ## Pages
-- Homepage: Introduces GamespecChecker and shows top and latest games to pick from.
+- Homepage: Introduces GamespecChecker and shows top and popular games to pick from.
 - Games page: Lists all games with genre filters and a search bar.
 - App page: Enter your PC specs (CPU and GPU by tier, plus RAM and storage) and pick a game to check.
 - Results page: Shows if your PC meets the recommended or minimum requirements or is below minimum, with a breakdown for each part and a Check Another Game button.
